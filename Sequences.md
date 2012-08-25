@@ -1,4 +1,4 @@
-Various sequences in the interaction between a user, XDI client, XDI2 server and Facebook Graph API.
+Various sequences in the interaction between a user, XDI client, XDI2 server and the Facebook Graph API.
 
 ## Sequence 1
 
