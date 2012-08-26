@@ -23,4 +23,4 @@ This diagram shows what happens when an XDI client makes a request to a part of 
 
 ![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
 
-Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookgemcontributor.txt)
+Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt)
