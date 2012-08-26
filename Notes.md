@@ -1,4 +1,4 @@
-The purpose of this project is to demonstrate how personal data from a Facebook account can be accessed in a global XDI network.
+The purpose of this project is to make personal data from a Facebook account accessible via a global XDI network.
 
 ### API Documentation
 
