@@ -7,6 +7,14 @@ The mapping between the Facebook Graph data model and XDI is done using an XDI d
 	+(https://facebook.com/)=!1111+(user)$!(+(gender))/!/(data:,male)
 	+(https://facebook.com/)=!1111+(user)$!(+(last_name))/!/(data:,Sabadello)
 
+## Dictionary
+
+[This Google Doc](https://docs.google.com/spreadsheet/ccc?key=0Atjr1ktUJEjodDdHeXFVWGxDSlpMeXRYeldZQTBTSnc#gid=5) contains:
+* A general XDI Dictionary for contact data
+* An example instance document
+* A mapping from Facebook graph object names to the corresponding entries in the XDI Dictionary
+* Various notes about the mapping process
+
 ## Diagram
 
 ![xdi2-connector-facebook.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/xdi2-connector-facebook.png)
