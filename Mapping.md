@@ -1,5 +1,9 @@
 The mapping between the Facebook Graph data model and XDI is done using an XDI dictionary.
 
+## Mapping file
+
+https://github.com/peacekeeper/xdi2-connector-facebook/blob/master/src/main/resources/xdi2/connector/facebook/mapping/mapping.xdi
+
 ## Example instance document
 
 	+(https://facebook.com/)=!1111+(user)$!(+(email))/!/(data:,markus.sabadello@gmail.com)
