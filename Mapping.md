@@ -2,10 +2,10 @@ The mapping between the Facebook Graph data model and XDI is done using an XDI d
 
 ## Example instance document
 
-	+(https://facebook.com/)=!1111$!(email)/!/(data:,markus.sabadello@gmail.com)
-	+(https://facebook.com/)=!1111$!(first_name)/!/(data:,Markus)
-	+(https://facebook.com/)=!1111$!(gender)/!/(data:,male)
-	+(https://facebook.com/)=!1111$!(last_name)/!/(data:,Sabadello)
+	+(https://facebook.com/)=!1111+(user)$!(+(email))/!/(data:,markus.sabadello@gmail.com)
+	+(https://facebook.com/)=!1111+(user)$!(+(first_name))/!/(data:,Markus)
+	+(https://facebook.com/)=!1111+(user)$!(+(gender))/!/(data:,male)
+	+(https://facebook.com/)=!1111+(user)$!(+(last_name))/!/(data:,Sabadello)
 
 ## Diagram
 
