@@ -12,10 +12,10 @@ Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://
 
 This is an example XDI $add message that can be used to store an OAuth access token in a user's XDI graph:
 
-	=!1111$($msg)$(!1)/$is()/(=!1111)
-	=!1111$($msg)$(!1)/$do/$do
-	=!1111$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
-	=!1111$($msg)$(!1)$do/$add/(=!1111$oauth$!(+token)/!/(data:,<oauth-access-token-here>))
+	=!1111$msg$(!1)/$is()/(=!1111)
+	=!1111$msg$(!1)/$do/$do
+	=!1111$msg$(!1)$secret$!($token)/!/(data:,s3cret)
+	=!1111$msg$(!1)$do/$add/(+(https://allfiled.com/)=!1111$oauth$!(+token)/!/(data:,<oauth-access-token-here>))
 
 ## Sequence 2
 
