@@ -15,7 +15,7 @@ This is an example XDI $add message that can be used to store an OAuth access to
 	=!1111$msg$(!1)/$is()/(=!1111)
 	=!1111$msg$(!1)/$do/$do
 	=!1111$msg$(!1)$secret$!($token)/!/(data:,s3cret)
-	=!1111$msg$(!1)$do/$add/(+(https://allfiled.com/)=!1111$oauth$!(+token)/!/(data:,<oauth-access-token-here>))
+	=!1111$msg$(!1)$do/$add/(+(https://facebook.com/)=!1111$oauth$!(+token)/!/(data:,<oauth-access-token-here>))
 
 ## Sequence 2
 
