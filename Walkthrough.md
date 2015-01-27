@@ -104,6 +104,9 @@ Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://
 
 Requesting attributes in a branch of the XDI graph that is mapped to the user's Facebook account:
 
-![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
+
+## Sequence Diagram
+
+[![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
 
 Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt)
