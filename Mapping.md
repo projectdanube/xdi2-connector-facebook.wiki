@@ -1,8 +1,10 @@
 The mapping between the Facebook Graph data model and XDI is done using an XDI dictionary.
 
+**Note: This page uses outdated XDI syntax and needs to be update.**
+
 ## Mapping file
 
-https://github.com/peacekeeper/xdi2-connector-facebook/blob/master/src/main/resources/xdi2/connector/facebook/mapping/mapping.xdi
+https://github.com/projectdanube/xdi2-connector-facebook/blob/master/src/main/resources/xdi2/connector/facebook/mapping/mapping.xdi
 
 ## Example instance document
 
@@ -21,6 +23,6 @@ https://github.com/peacekeeper/xdi2-connector-facebook/blob/master/src/main/reso
 
 ## Diagram
 
-![xdi2-connector-facebook.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/xdi2-connector-facebook.png)
+![xdi2-connector-facebook.png](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/xdi2-connector-facebook.png)
 
-Source: [xdi2-connector-facebook.pptx](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/xdi2-connector-facebook.pptx)
+Source: [xdi2-connector-facebook.pptx](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/xdi2-connector-facebook.pptx)
