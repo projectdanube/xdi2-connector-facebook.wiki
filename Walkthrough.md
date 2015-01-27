@@ -72,7 +72,7 @@ Example attributes on the cloud card:
 
 ***
 
-**Step 8:** The cloud card viewed by a visitor on the web. The attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
+**Step 8:** The cloud card viewed by a visitor [on the web](https://cloud-cards.xdi2.org/OTE/%3Dpeacekeeper%23facebook). The attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)
 
@@ -82,7 +82,7 @@ In this case, all attributes are public, i.e. can be viewed without a link contr
 
 ***
 
-**Step 9:** The cloud card may also be viewed by the XDI Ninja! browser plugin. Again, the attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
+**Step 9:** The cloud card may also be viewed by the [XDI Ninja!](http://xdi.ninja/) browser plugin. Again, the attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)
 
