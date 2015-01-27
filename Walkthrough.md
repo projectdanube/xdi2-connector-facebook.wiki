@@ -92,4 +92,8 @@ Depending on whether **$ref** or **$rep** equivalence links are used in the grap
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_8.png)
 
-Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
+***
+
+**Step 9:** Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_9.png)
