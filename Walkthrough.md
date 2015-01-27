@@ -6,8 +6,6 @@ This is a connector plugin for the XDI2 server. It can map personal data from th
 
 ## Sequence Diagram 1
 
-This diagram shows how a user can authorize an XDI2 Server to access a Facebook account. This involves a standard OAuth 2.0 redirection sequence ([Authorization Code Grant](http://developers.facebook.com/docs/authentication/server-side/)) to obtain an access token, which is then stored in the user's XDI graph for later use.
-
 ![websequencediagrams-obtaining-facebook-oauth-access-token.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.png)
 
 Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.txt)
@@ -22,47 +20,47 @@ Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt]
 
 ## Walkthrough
 
-
-**Step 1:** blabla step 1
+**Step 1:** The XDI2 Facebook connector plugin comes with a built-in [demo application](https://server.xdi2.org/xdi2-connector-facebook/client). The first step is to authorize an XDI graph to access a Facebook account. This involves a standard OAuth 2.0 flow ([Authorization Code Grant](http://developers.facebook.com/docs/authentication/server-side/)) to obtain an access token, which is then stored in the user's XDI graph for later use.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_1.png)
 
-more blabla
+From the perspective of the Facebook API, the XDI2 Facebook connector plugin is a client app like any other.
 
 ***
 
-**Step 2:** blabla step 2
+**Step 2:** During the OAuth 2.0 flow, the user is asked to approve the permissions requested by the XDI2 Facebook connector plugin.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_2.png)
 
-more blabla
-
-This is an example XDI $add message that can be used to store an OAuth access token in a user's XDI graph:
-
-	=!1111$($msg)$(!1)/$is()/(=!1111)
-	=!1111$($msg)$(!1)/$do/$do
-	=!1111$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
-	=!1111$($msg)$(!1)$do/$add/(+(https://facebook.com/)=!1111$oauth$!(+token)/!/(data:,<oauth-access-token-here>))
-
 ***
 
-**Step 3:** blabla step 3
+**Step 3:** Assuming the user approves the permissions, the demo application obtains a valid OAuth 2.0 access token.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_3.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_3.png)
 
-more blabla
+The OAuth 2.0 access token as well as the Facebook user ID are stored in the XDI graph as follows:
+
+	(https://facebook.com/)[=]!1111/$ref/(https://facebook.com/)[=]!588183713
+	(https://facebook.com/)[=]!588183713<$oauth><$token>&/&/"....."
+
+Note that there is a $ref equivalence link that relates the user's XDI cloud number to the Facebook user ID.
 
 ***
 
-**Step 4:** blabla step 4
+**Step 4:** From now on, XDI clients can request personal data in a branch of the XDI graph that is mapped to the user's Facebook account.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_4.png)
 
-more blabla
+Example personal data from Facebook:
+
+	(https://facebook.com/)[=]!588183713#(user)<#(email)>&/&/"markus@projectdanube.org"
+	(https://facebook.com/)[=]!588183713#(user)<#(first_name)>&/&/"Markus"
+	(https://facebook.com/)[=]!588183713#(user)<#(gender)>&/&/"male"
+	(https://facebook.com/)[=]!588183713#(user)<#(last_name)>&/&/"Sabadello"
 
 ***
 
-**Step 5:** blabla step 5
+**Step 5:** Besides using the built-in demo application that comes with the XDI2 Facebook connector plugin, the [Cloud Manager](https://cloud-manager.projectdanube.org/) application can also be used to request and revoke Facebook OAuth 2.0 access tokens.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_5.png)
 
