@@ -78,16 +78,18 @@ more blabla
 
 ***
 
-**Step 7:** blabla step 7
+**Step 7:** The cloud card viewed by a visitor on the web.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_7.png)
 
-more blabla
+In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the cloud card.
+
+Depending on whether **$ref** or **$rep** equivalence links are used in the graph, the fact that personal data on the cloud card comes from Facebook may or may not be visible by an XDI client.
 
 ***
 
-**Step 8:** blabla step 8
+**Step 8:** The cloud card may also be viewed by the XDI Ninja! browser plugin.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_8.png)
 
-more blabla
+Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
