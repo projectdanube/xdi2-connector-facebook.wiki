@@ -29,7 +29,7 @@ The OAuth 2.0 access token as well as the Facebook user ID are stored in the XDI
 	(https://facebook.com/)[=]!1111/$ref/(https://facebook.com/)[=]!588183713
 	(https://facebook.com/)[=]!588183713<$oauth><$token>&/&/"....."
 
-Note that there is a $ref equivalence link that relates the user's XDI cloud number to the Facebook user ID.
+Note that there is a **$ref** equivalence link that relates the user's XDI cloud number to the Facebook user ID.
 
 ***
 
@@ -56,29 +56,27 @@ Example personal data from Facebook:
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)
 
-more blabla
-
 ***
 
-**Step 7:** blabla step 7
+**Step 7:** The functionality of connectors becomes especially interesting when combined with cloud cards and other XDI applications. For example, it is possible the use **$ref** relations to link an attribute such as "email" on a cloud card to a Facebook attribute.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)
 
-more blabla
+In a "normal" cloud card, the attributes on the card are simply stored in the XDI graph itself. In this case however, the "First Name" and "Last Name" attributes on the **=peacekeeper#facebook** cloud card are linked to their corresponding attributes in the user's Facebook account.
 
 ***
 
-**Step 8:** The cloud card viewed by a visitor on the web.
+**Step 8:** The cloud card viewed by a visitor on the web. The attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)
 
-In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the cloud card.
+Depending on whether **$ref** or **$rep** equivalence links are used in the XDI graph, the fact that attributes on the cloud card come from Facebook may or may not be transparent to an XDI client.
 
-Depending on whether **$ref** or **$rep** equivalence links are used in the graph, the fact that personal data on the cloud card comes from Facebook may or may not be visible by an XDI client.
+In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the cloud card and establish a link contract.
 
 ***
 
-**Step 9:** The cloud card may also be viewed by the XDI Ninja! browser plugin.
+**Step 9:** The cloud card may also be viewed by the XDI Ninja! browser plugin. Again, the attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)
 
@@ -90,13 +88,15 @@ Depending on whether **$ref** or **$rep** equivalence links are used in the grap
 
 ## Sequence Diagram 1
 
+Obtaining a Facebook OAuth 2.0 access token:
+
 ![websequencediagrams-obtaining-facebook-oauth-access-token.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.png)
 
 Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.txt)
 
 ## Sequence Diagram 2
 
-This diagram shows what happens when an XDI client makes a request to a part of the user's graph that maps to personal data in a Facebook account. For this to work, the OAuth 2.0 access token is needed, i.e. Sequence 1 must have been completed first.
+Requesting attributes in a branch of the XDI graph that is mapped to the user's Facebook account:
 
 ![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
 
