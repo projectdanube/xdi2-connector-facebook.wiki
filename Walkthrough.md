@@ -33,11 +33,11 @@ Note that there is a **$ref** equivalence link that relates the user's XDI cloud
 
 ***
 
-**Step 4:** From now on, XDI clients can request personal data in a branch of the XDI graph that is mapped to the user's Facebook account.
+**Step 4:** From now on, XDI clients can request attributes in a branch of the XDI graph that is mapped to the user's Facebook account.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)
 
-Example personal data from Facebook:
+Example attributes from Facebook:
 
 	(https://facebook.com/)[=]!588183713#(user)<#(email)>&/&/"markus@projectdanube.org"
 	(https://facebook.com/)[=]!588183713#(user)<#(first_name)>&/&/"Markus"
@@ -58,11 +58,17 @@ Example personal data from Facebook:
 
 ***
 
-**Step 7:** The functionality of connectors becomes especially interesting when combined with cloud cards and other XDI applications. For example, it is possible the use **$ref** relations to link an attribute such as "email" on a cloud card to a Facebook attribute.
+**Step 7:** The functionality of connectors becomes especially interesting when combined with cloud cards and other XDI applications. For example, it is possible to use **$ref** relations to link an attribute on a cloud card to a corresponding Facebook attribute.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)
 
 In a "normal" cloud card, the attributes on the card are simply stored in the XDI graph itself. In this case however, the "First Name" and "Last Name" attributes on the **=peacekeeper#facebook** cloud card are linked to their corresponding attributes in the user's Facebook account.
+
+Example attributes on the cloud card:
+
+	[=]!:uuid:f3e998b9-dfef-49b9-9f44-0b8a98e31a1f[$card]!:uuid:ff98ec9f-6571-4282-b577-2c402a1a8c02$public<#first><#name>&/$ref/(https://facebook.com/)[=]!588183713#(user)<#(first_name)>&
+	[=]!:uuid:f3e998b9-dfef-49b9-9f44-0b8a98e31a1f[$card]!:uuid:ff98ec9f-6571-4282-b577-2c402a1a8c02$public<#last><#name>&/$ref/(https://facebook.com/)[=]!588183713#(user)<#(last_name)>&
+
 
 ***
 
