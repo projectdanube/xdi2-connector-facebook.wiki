@@ -25,7 +25,7 @@ Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt]
 
 **Step 1:** blabla step 1
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_1.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_1.png)
 
 more blabla
 
@@ -33,7 +33,7 @@ more blabla
 
 **Step 2:** blabla step 2
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_2.png)
 
 more blabla
 
@@ -48,7 +48,7 @@ This is an example XDI $add message that can be used to store an OAuth access to
 
 **Step 3:** blabla step 3
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_3.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_3.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_3.png)
 
 more blabla
 
@@ -56,7 +56,7 @@ more blabla
 
 **Step 4:** blabla step 4
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_4.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_4.png)
 
 more blabla
 
@@ -64,7 +64,7 @@ more blabla
 
 **Step 5:** blabla step 5
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_5.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_5.png)
 
 more blabla
 
@@ -72,7 +72,7 @@ more blabla
 
 **Step 6:** blabla step 6
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_6.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_6.png)
 
 more blabla
 
@@ -80,7 +80,7 @@ more blabla
 
 **Step 7:** The cloud card viewed by a visitor on the web.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_7.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_7.png)
 
 In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the cloud card.
 
@@ -90,10 +90,10 @@ Depending on whether **$ref** or **$rep** equivalence links are used in the grap
 
 **Step 8:** The cloud card may also be viewed by the XDI Ninja! browser plugin.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_8.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_8.png)
 
 ***
 
 **Step 9:** Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_9.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_9.png)
