@@ -4,13 +4,15 @@ This is a description and walkthrough for the connector plugin for the XDI2 serv
 
 This is a connector plugin for the XDI2 server. It can map personal data from the Facebook Graph API to XDI. This personal data can subsequently be integrated with all features and applications of XDI such as link contracts, $ref relations, cloud cards, etc.
 
-## Sequence Diagrams
+## Sequence Diagram 1
 
 This diagram shows how a user can authorize an XDI2 Server to access a Facebook account. This involves a standard OAuth 2.0 redirection sequence ([Authorization Code Grant](http://developers.facebook.com/docs/authentication/server-side/)) to obtain an access token, which is then stored in the user's XDI graph for later use.
 
 ![websequencediagrams-obtaining-facebook-oauth-access-token.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.png)
 
 Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.txt)
+
+## Sequence Diagram 2
 
 This diagram shows what happens when an XDI client makes a request to a part of the user's graph that maps to personal data in a Facebook account. For this to work, the OAuth 2.0 access token is needed, i.e. Sequence 1 must have been completed first.
 
@@ -23,7 +25,7 @@ Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt]
 
 **Step 1:** blabla step 1
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_1.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_1.png)
 
 more blabla
 
@@ -31,11 +33,9 @@ more blabla
 
 **Step 2:** blabla step 2
 
-[![](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_acmenews_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
 
 more blabla
-
-***
 
 This is an example XDI $add message that can be used to store an OAuth access token in a user's XDI graph:
 
@@ -43,3 +43,43 @@ This is an example XDI $add message that can be used to store an OAuth access to
 	=!1111$($msg)$(!1)/$do/$do
 	=!1111$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
 	=!1111$($msg)$(!1)$do/$add/(+(https://facebook.com/)=!1111$oauth$!(+token)/!/(data:,<oauth-access-token-here>))
+
+***
+
+**Step 3:** blabla step 3
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+
+more blabla
+
+***
+
+**Step 4:** blabla step 4
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+
+more blabla
+
+***
+
+**Step 5:** blabla step 5
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+
+more blabla
+
+***
+
+**Step 6:** blabla step 6
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+
+more blabla
+
+***
+
+**Step 7:** blabla step 7
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+
+more blabla
