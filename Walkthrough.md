@@ -8,7 +8,7 @@ This is a connector plugin for the XDI2 server. It can map personal data from th
 
 **Step 1:** The XDI2 Facebook connector plugin comes with a built-in [demo application](https://server.xdi2.org/xdi2-connector-facebook/client). The first step is to authorize an XDI graph to access a Facebook account. This involves a standard OAuth 2.0 flow ([Authorization Code Grant](http://developers.facebook.com/docs/authentication/server-side/)) to obtain an access token, which is then stored in the user's XDI graph for later use.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_1.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)
 
 From the perspective of the Facebook API, the XDI2 Facebook connector plugin is a client app like any other.
 
@@ -16,13 +16,13 @@ From the perspective of the Facebook API, the XDI2 Facebook connector plugin is 
 
 **Step 2:** During the OAuth 2.0 flow, the user is asked to approve the permissions requested by the XDI2 Facebook connector plugin.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)
 
 ***
 
 **Step 3:** Assuming the user approves the permissions, the demo application obtains a valid OAuth 2.0 access token.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_3.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_3.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_3.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_3.png)
 
 The OAuth 2.0 access token as well as the Facebook user ID are stored in the XDI graph as follows:
 
@@ -35,7 +35,7 @@ Note that there is a $ref equivalence link that relates the user's XDI cloud num
 
 **Step 4:** From now on, XDI clients can request personal data in a branch of the XDI graph that is mapped to the user's Facebook account.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_4.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)
 
 Example personal data from Facebook:
 
@@ -48,13 +48,13 @@ Example personal data from Facebook:
 
 **Step 5:** The Facebook OAuth 2.0 access token may be revoked. At this point it is also deleted from the user's XDI graph.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_5.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)
 
 ***
 
 **Step 6:** Besides using the built-in demo application that comes with the XDI2 Facebook connector plugin, the [Cloud Manager](https://cloud-manager.projectdanube.org/) application can also be used to request and revoke Facebook OAuth 2.0 access tokens.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_6.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)
 
 more blabla
 
@@ -62,7 +62,7 @@ more blabla
 
 **Step 7:** blabla step 7
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_7.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)
 
 more blabla
 
@@ -70,7 +70,7 @@ more blabla
 
 **Step 8:** The cloud card viewed by a visitor on the web.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_8.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)
 
 In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the cloud card.
 
@@ -80,13 +80,13 @@ Depending on whether **$ref** or **$rep** equivalence links are used in the grap
 
 **Step 9:** The cloud card may also be viewed by the XDI Ninja! browser plugin.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_9.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)
 
 ***
 
 **Step 10:** Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_10.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_10.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_10.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_10.png)
 
 ## Sequence Diagram 1
 
