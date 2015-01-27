@@ -96,14 +96,14 @@ In this case, all attributes are public, i.e. can be viewed without a link contr
 
 Obtaining a Facebook OAuth 2.0 access token:
 
-![websequencediagrams-obtaining-facebook-oauth-access-token.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.png)
+![websequencediagrams-obtaining-facebook-oauth-access-token.png](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.png)
 
-Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.txt)
+Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.txt)
 
 ## Sequence Diagram 2
 
 Requesting attributes in a branch of the XDI graph that is mapped to the user's Facebook account:
 
-![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
+![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
 
-Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt)
+Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt](https://raw.github.com/projectdanube/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt)
