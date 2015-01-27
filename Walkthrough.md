@@ -83,3 +83,11 @@ more blabla
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_7.png)
 
 more blabla
+
+***
+
+**Step 8:** blabla step 8
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_8.png)
+
+more blabla
