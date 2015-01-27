@@ -4,20 +4,6 @@ This is a description and walkthrough for the connector plugin for the XDI2 serv
 
 This is a connector plugin for the XDI2 server. It can map personal data from the Facebook Graph API to XDI. This personal data can subsequently be integrated with all features and applications of XDI such as link contracts, $ref relations, cloud cards, etc.
 
-## Sequence Diagram 1
-
-![websequencediagrams-obtaining-facebook-oauth-access-token.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.png)
-
-Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.txt)
-
-## Sequence Diagram 2
-
-This diagram shows what happens when an XDI client makes a request to a part of the user's graph that maps to personal data in a Facebook account. For this to work, the OAuth 2.0 access token is needed, i.e. Sequence 1 must have been completed first.
-
-![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
-
-Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt)
-
 ## Walkthrough
 
 **Step 1:** The XDI2 Facebook connector plugin comes with a built-in [demo application](https://server.xdi2.org/xdi2-connector-facebook/client). The first step is to authorize an XDI graph to access a Facebook account. This involves a standard OAuth 2.0 flow ([Authorization Code Grant](http://developers.facebook.com/docs/authentication/server-side/)) to obtain an access token, which is then stored in the user's XDI graph for later use.
@@ -60,15 +46,13 @@ Example personal data from Facebook:
 
 ***
 
-**Step 5:** Besides using the built-in demo application that comes with the XDI2 Facebook connector plugin, the [Cloud Manager](https://cloud-manager.projectdanube.org/) application can also be used to request and revoke Facebook OAuth 2.0 access tokens.
+**Step 5:** The Facebook OAuth 2.0 access token may be revoked. At this point it is also deleted from the user's XDI graph.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_5.png)
 
-more blabla
-
 ***
 
-**Step 6:** blabla step 6
+**Step 6:** Besides using the built-in demo application that comes with the XDI2 Facebook connector plugin, the [Cloud Manager](https://cloud-manager.projectdanube.org/) application can also be used to request and revoke Facebook OAuth 2.0 access tokens.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_6.png)
 
@@ -76,9 +60,17 @@ more blabla
 
 ***
 
-**Step 7:** The cloud card viewed by a visitor on the web.
+**Step 7:** blabla step 7
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_7.png)
+
+more blabla
+
+***
+
+**Step 8:** The cloud card viewed by a visitor on the web.
+
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_8.png)
 
 In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the cloud card.
 
@@ -86,12 +78,26 @@ Depending on whether **$ref** or **$rep** equivalence links are used in the grap
 
 ***
 
-**Step 8:** The cloud card may also be viewed by the XDI Ninja! browser plugin.
+**Step 9:** The cloud card may also be viewed by the XDI Ninja! browser plugin.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_8.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_9.png)
 
 ***
 
-**Step 9:** Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
+**Step 10:** Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_9.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_10.png)](http://projectdanube.github.io/xdi2-connect-facebook/shot_facebook_10.png)
+
+## Sequence Diagram 1
+
+![websequencediagrams-obtaining-facebook-oauth-access-token.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.png)
+
+Source: [websequencediagrams-obtaining-facebook-oauth-access-token.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-obtaining-facebook-oauth-access-token.txt)
+
+## Sequence Diagram 2
+
+This diagram shows what happens when an XDI client makes a request to a part of the user's graph that maps to personal data in a Facebook account. For this to work, the OAuth 2.0 access token is needed, i.e. Sequence 1 must have been completed first.
+
+![websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.png)
+
+Source: [websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt](https://raw.github.com/peacekeeper/xdi2-connector-facebook/master/resources/websequencediagrams-xdi-get-request-handled-by-facebookcontributor.txt)
