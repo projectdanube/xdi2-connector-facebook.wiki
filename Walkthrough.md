@@ -1,4 +1,4 @@
-This is a description and walkthrough for the connector plugin for the XDI2 server that maps data from Facebook to XDI.
+This is a description and walkthrough for the connector plugin for the XDI2 server that maps personal data from Facebook to XDI.
 
 ## Scenario
 
