@@ -48,7 +48,7 @@ This is an example XDI $add message that can be used to store an OAuth access to
 
 **Step 3:** blabla step 3
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_3.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_3.png)
 
 more blabla
 
@@ -56,7 +56,7 @@ more blabla
 
 **Step 4:** blabla step 4
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_4.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_4.png)
 
 more blabla
 
@@ -64,7 +64,7 @@ more blabla
 
 **Step 5:** blabla step 5
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_5.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_5.png)
 
 more blabla
 
@@ -72,7 +72,7 @@ more blabla
 
 **Step 6:** blabla step 6
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_6.png)
 
 more blabla
 
@@ -80,6 +80,6 @@ more blabla
 
 **Step 7:** blabla step 7
 
-[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_2.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_2.png)
+[![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connect-acmenews/shot_facebook_7.png)
 
 more blabla
