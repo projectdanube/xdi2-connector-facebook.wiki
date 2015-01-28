@@ -52,19 +52,19 @@ Example attributes from Facebook:
 
 ***
 
-**Step 6:** Besides using the built-in demo application that comes with the XDI2 Facebook connector plugin, the [Cloud Manager](https://cloud-manager.projectdanube.org/) application can also be used to request and revoke Facebook OAuth 2.0 access tokens.
+**Step 6:** Besides using the built-in demo application that comes with the XDI2 Facebook connector plugin, the [Cloud Manager](https://cloud-manager.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-manager)) application can also be used to request and revoke Facebook OAuth 2.0 access tokens.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_6.png)
 
 ***
 
-**Step 7:** The functionality of connectors becomes especially interesting when combined with cloud cards and other XDI applications. For example, it is possible to use **$ref** relations to link an attribute on a cloud card to a corresponding Facebook attribute.
+**Step 7:** The functionality of connectors becomes especially interesting when combined with Cloud Cards and other XDI applications. For example, it is possible to use **$ref** relations to link an attribute on a Cloud Card to a corresponding Facebook attribute.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_7.png)
 
-In a "normal" cloud card, the attributes on the card are simply stored in the XDI graph itself. In this case however, the "First Name" and "Last Name" attributes on the **=peacekeeper#facebook** cloud card are linked to their corresponding attributes in the user's Facebook account.
+In a "normal" Cloud Card, the attributes on the card are simply stored in the XDI graph itself. In this case however, the "first name" and "last name" attributes on the **=peacekeeper#facebook** Cloud Card are linked to their corresponding attributes in the user's Facebook account.
 
-Example attributes on the cloud card:
+Example attributes on the Cloud Card:
 
 	[=]!:uuid:f3e998b9-dfef-49b9-9f44-0b8a98e31a1f[$card]!:uuid:ff98ec9f-6571-4282-b577-2c402a1a8c02$public<#first><#name>&/$ref/(https://facebook.com/)[=]!588183713#(user)<#(first_name)>&
 	[=]!:uuid:f3e998b9-dfef-49b9-9f44-0b8a98e31a1f[$card]!:uuid:ff98ec9f-6571-4282-b577-2c402a1a8c02$public<#last><#name>&/$ref/(https://facebook.com/)[=]!588183713#(user)<#(last_name)>&
@@ -72,23 +72,23 @@ Example attributes on the cloud card:
 
 ***
 
-**Step 8:** The cloud card viewed by a visitor [on the web](https://cloud-cards.xdi2.org/OTE/%3Dpeacekeeper%23facebook). The attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
+**Step 8:** The Cloud Card can be accessed by a visitor using the web-based [Cloud Card Viewer](https://cloud-cards.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-cloudcards)). The attributes on the Cloud Card come from the user's Facebook account rather than being stored in the XDI graph itself.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_8.png)
 
-Depending on whether **$ref** or **$rep** equivalence links are used in the XDI graph, the fact that attributes on the cloud card come from Facebook may or may not be transparent to an XDI client.
+Depending on whether **$ref** or **$rep** equivalence links are used in the XDI graph, the fact that attributes on the Cloud Card come from Facebook may or may not be transparent to an XDI client.
 
-In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the cloud card and establish a link contract.
+In this case, all attributes are public, i.e. can be viewed without a link contract. If they were private, an XDI Connect flow would be needed to initiate a connection request to the Cloud Card and establish a link contract.
 
 ***
 
-**Step 9:** The cloud card may also be viewed by the [XDI Ninja!](http://xdi.ninja/) browser plugin. Again, the attributes on the cloud card come from the user's Facebook account rather than being stored in the XDI graph itself.
+**Step 9:** The Cloud Card may also be viewed by the [XDI Ninja! browser plugin](http://xdi.ninja/) ([source](https://github.com/projectdanube/xdi-ninja)) browser plugin. Again, the attributes on the Cloud Card come from the user's Facebook account rather than being stored in the XDI graph itself.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_9.png)
 
 ***
 
-**Step 10:** Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the cloud card changes.
+**Step 10:** Since the XDI Ninja! browser plugin periodically checks cloud cards for updates, a popup window would appear if a Facebook attribute in the Cloud Card changes.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_10.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_10.png)
 
