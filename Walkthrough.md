@@ -6,7 +6,7 @@ This is a connector plugin for the XDI2 server. It can map personal data from th
 
 ## Walkthrough
 
-**Step 1:** The XDI2 Facebook connector plugin comes with a built-in [demo application](https://server.xdi2.org/xdi2-connector-facebook/client). The first step is to authorize an XDI graph to access a Facebook account. This involves a standard OAuth 2.0 flow ([Authorization Code Grant](http://developers.facebook.com/docs/authentication/server-side/)) to obtain an access token, which is then stored in the user's XDI graph for later use.
+**Step 1:** The XDI2 Facebook connector plugin comes with a built-in [demo application](https://server.xdi2.org/xdi2-connector-facebook/client). The first step is to authorize an XDI graph to access a Facebook account. This involves a standard OAuth 2.0 flow [(Authorization Code Grant)](http://developers.facebook.com/docs/authentication/server-side/) to obtain an access token, which is then stored in the user's XDI graph for later use.
 
 [![](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)](http://projectdanube.github.io/xdi2-connector-facebook/shot_facebook_1.png)
 
